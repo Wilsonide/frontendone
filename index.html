@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Card | Stage 0</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html" data-testid="nav-home">Home</a></li>
+        <li><a href="about.html" data-testid="nav-about">About</a></li>
+        <li><a href="contact.html" data-testid="nav-contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main class="wrapper">
+      <article data-testid="test-profile-card" class="profile-card">
+        <figure class="avatar">
+          <img
+            src="https://ca.slack-edge.com/T09AMR8A9C3-U09M05Y5QGZ-c675bd277d11-512"
+            alt="User Avatar"
+            data-testid="test-user-avatar"
+          />
+        </figure>
+
+        <header>
+          <h2 data-testid="test-user-name">Wilson Icheku</h2>
+          <p data-testid="test-user-bio">
+            Frontend developer passionate about building clean, responsive, and
+            accessible web experiences with HTML, CSS, and JavaScript.
+          </p>
+        </header>
+
+        <p class="time">
+          <span>Current Time:</span>
+          <strong data-testid="test-user-time" id="user-time"></strong>
+        </p>
+
+        <nav data-testid="test-user-social-links" aria-label="Social Links">
+          <ul>
+            <li>
+              <a
+                href="https://x.com/IchekuWilson"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-twitter"
+              >
+                Twitter
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/Wilsonide"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-github"
+              >
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://linkedin.com/in/wilson-icheku"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="test-user-social-linkedin"
+              >
+                LinkedIn
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="lists">
+          <section data-testid="test-user-hobbies">
+            <h3>Hobbies</h3>
+            <ul>
+              <li>Coding</li>
+              <li>Reading</li>
+              <li>Traveling</li>
+            </ul>
+          </section>
+
+          <section data-testid="test-user-dislikes">
+            <h3>Dislikes</h3>
+            <ul>
+              <li>Procrastination</li>
+              <li>Messy code</li>
+              <li>Traffic jams</li>
+            </ul>
+          </section>
+        </div>
+      </article>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
